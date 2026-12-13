@@ -1,1 +1,14 @@
 
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Mid-Drive E-Bike Model"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Diress
+    given-names: "Henok M."
+  - family-names: Prévost
+    given-names: Adrien
+  - family-names: Lambert
+    given-names: Adrien
+
