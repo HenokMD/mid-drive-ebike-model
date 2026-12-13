@@ -1,0 +1,18 @@
+
+# MATLAB files
+*.asv
+*.m~
+*.autosave
+slprj/
+sccprj/
+*.slxc
+
+# Simulink generated files
+*_ert_rtw/
+*_grt_rtw/
+*.mexw64
+*.mexmaci64
+*.mexa64
+
+# MATLAB editor and workspace files
+*.mat
